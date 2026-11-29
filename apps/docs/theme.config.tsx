@@ -3,7 +3,7 @@ import { AlignTrueLogo } from "@aligntrue/ui-base";
 
 const config = {
   logo: <AlignTrueLogo size="md" />,
-  logoLink: "https://aligntrue.ai",
+  logoLink: "https://aligntrue.dev",
   project: {
     link: "https://github.com/AlignTrue/aligntrue",
   },

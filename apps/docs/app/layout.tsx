@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import type { Metadata, Viewport } from "next";
 import { Providers } from "./providers";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://aligntrue.ai";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://aligntrue.dev";
 
 export const viewport: Viewport = {
   width: "device-width",

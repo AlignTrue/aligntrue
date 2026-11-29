@@ -8,15 +8,15 @@
   "rewrites": [
     {
       "source": "/docs",
-      "destination": "https://docs.aligntrue.ai/docs"
+      "destination": "https://docs.aligntrue.dev/docs"
     },
     {
       "source": "/docs/:path+",
-      "destination": "https://docs.aligntrue.ai/docs/:path+"
+      "destination": "https://docs.aligntrue.dev/docs/:path+"
     },
     {
       "source": "/_pagefind/:path*",
-      "destination": "https://docs.aligntrue.ai/_pagefind/:path*"
+      "destination": "https://docs.aligntrue.dev/_pagefind/:path*"
     }
   ],
   "redirects": [

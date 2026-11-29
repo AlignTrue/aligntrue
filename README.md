@@ -29,16 +29,16 @@ AlignTrue is the system of record for AI. Models commoditize, trust doesn't. We 
 
 ## Learn more
 
-- Architecture: [/docs/architecture](https://aligntrue.ai/docs/architecture)
-- Invariants: [/docs/architecture/invariants](https://aligntrue.ai/docs/architecture/invariants)
-- Trajectories: [/docs/architecture/trajectories](https://aligntrue.ai/docs/architecture/trajectories)
-- Simulation: [/docs/architecture/simulation](https://aligntrue.ai/docs/architecture/simulation)
-- Concepts: [/docs/concepts/derived-artifacts](https://aligntrue.ai/docs/concepts/derived-artifacts)
+- Architecture: [/docs/architecture](https://aligntrue.dev/docs/architecture)
+- Invariants: [/docs/architecture/invariants](https://aligntrue.dev/docs/architecture/invariants)
+- Trajectories: [/docs/architecture/trajectories](https://aligntrue.dev/docs/architecture/trajectories)
+- Simulation: [/docs/architecture/simulation](https://aligntrue.dev/docs/architecture/simulation)
+- Concepts: [/docs/concepts/derived-artifacts](https://aligntrue.dev/docs/concepts/derived-artifacts)
 
 ## Contributing & security
 
-- Security: [policy](https://aligntrue.ai/docs/security)
-- About: [project background](https://aligntrue.ai/docs/about)
+- Security: [policy](https://aligntrue.dev/docs/security)
+- About: [project background](https://aligntrue.dev/docs/about)
 
 ---
 

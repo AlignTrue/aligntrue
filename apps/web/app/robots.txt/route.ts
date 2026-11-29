@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://aligntrue.ai";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://aligntrue.dev";
 
 export const dynamic = "force-static";
 

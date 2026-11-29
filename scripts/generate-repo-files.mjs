@@ -42,7 +42,7 @@ function transformLinks(
   content = content.replace(
     /\[([^\]]+)\]\(\/docs\/([^)]+)\)/g,
     (match, text, path) => {
-      return `[${text}](https://aligntrue.ai/docs/${path})`;
+      return `[${text}](https://aligntrue.dev/docs/${path})`;
     },
   );
 
