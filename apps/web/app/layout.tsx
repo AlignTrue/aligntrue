@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "AlignTrue",
     description:
       "Experimental AI ops platform with deterministic receipts, governed connectors, and rebuildable projections.",
-    url: "https://aligntrue.ai",
+    url: "https://aligntrue.dev",
     siteName: "AlignTrue",
     images: [
       {
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
       "Experimental AI ops platform with deterministic receipts, governed connectors, and rebuildable projections.",
     images: ["/aligntrue-og-image.png"],
   },
-  metadataBase: new URL("https://aligntrue.ai"),
+  metadataBase: new URL("https://aligntrue.dev"),
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

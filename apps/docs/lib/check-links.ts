@@ -7,7 +7,7 @@ import { fileURLToPath } from "url";
  *
  * Validates:
  * - /docs/... links in docs content
- * - https://aligntrue.ai/... links in docs + CLI source files
+ * - https://aligntrue.dev/... links in docs + CLI source files
  * - Short links that map to redirects defined in apps/docs/vercel.json
  */
 
@@ -18,8 +18,8 @@ const DOCS_ROOT = path.join(__dirname, "../content");
 const REDIRECTS_PATH = path.join(__dirname, "../vercel.json");
 
 const MARKDOWN_LINK_PATTERN =
-  /\[([^\]]+)\]\(((?:https?:\/\/aligntrue\.ai\/[^\s)]+)|(?:\/docs\/[^\s)]+))\)/g;
-const ABSOLUTE_LINK_PATTERN = /https?:\/\/aligntrue\.ai\/[^\s)"']+/g;
+  /\[([^\]]+)\]\(((?:https?:\/\/aligntrue\.(?:ai|dev)\/[^\s)]+)|(?:\/docs\/[^\s)]+))\)/g;
+const ABSOLUTE_LINK_PATTERN = /https?:\/\/aligntrue\.(?:ai|dev)\/[^\s)"']+/g;
 // Exclude ) " ' ] ( so we don't consume markdown link syntax like ](
 const RELATIVE_DOCS_PATTERN = /\/docs\/[^\s)"'\]\(]+/g;
 
@@ -128,7 +128,10 @@ function linkExists(linkPath: string): boolean {
 function normalizeLink(raw: string): string {
   try {
     const url = new URL(raw);
-    if (url.protocol === "https:" && url.host === "aligntrue.ai") {
+    if (
+      url.protocol === "https:" &&
+      (url.host === "aligntrue.dev" || url.host === "aligntrue.ai")
+    ) {
       return url.pathname + url.search + url.hash;
     }
   } catch {

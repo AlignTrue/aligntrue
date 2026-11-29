@@ -7,7 +7,6 @@
   "devCommand": "pnpm dev",
   "installCommand": "pnpm install",
   "framework": "nextjs",
-  "public": false,
   "regions": ["iad1"],
   "redirects": [
     {

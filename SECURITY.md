@@ -103,8 +103,8 @@ Security advisories must include:
 
 ## Related documentation
 
-- [Development Setup](https://aligntrue.ai/docs/development/setup)
-- [Development Commands](https://aligntrue.ai/docs/development/commands)
+- [Development Setup](https://aligntrue.dev/docs/development/setup)
+- [Development Commands](https://aligntrue.dev/docs/development/commands)
 
 ---
 
