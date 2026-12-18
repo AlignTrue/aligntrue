@@ -31,7 +31,7 @@
     "@pagefind/default-ui": "^1.5.2",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "fast-xml-parser": "5.10.1",
+    "fast-xml-parser": "5.12.1",
     "pagefind": "^1.5.2"
   }
 }
